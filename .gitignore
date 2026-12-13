@@ -1,0 +1,6 @@
+/build/
+*.o
+stop_rewriting
+*.exe
+*.pdb
+images/
